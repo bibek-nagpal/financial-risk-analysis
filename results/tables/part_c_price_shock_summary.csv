@@ -1,0 +1,7 @@
+,hedged_pnl,hedged_pnl,unhedged_pnl,unhedged_pnl
+stock,Britannia,Larsen & Toubro,Britannia,Larsen & Toubro
+scenario,,,,
++1%,82.07,19.29,251.71,60.05
++2%,198.59,59.96,537.86,141.48
+-1%,-37.45,6.22,-207.08,-34.55
+-2%,-20.89,42.17,-360.16,-39.35

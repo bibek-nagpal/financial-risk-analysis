@@ -1,0 +1,3 @@
+ticker,stock,liquidity_class,strategy_type,spot,initial_portfolio_value,portfolio_delta,portfolio_gamma,portfolio_vega
+BRITANNIA.NS,Britannia,Illiquid,Single Maturity,5654.5,2466.03,4.086,0.01398,99.546975
+LT.NS,Larsen & Toubro,Liquid,Mixed Maturity,4076.300048828125,5618.780000000001,1.1775,0.01535,163.4361

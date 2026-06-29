@@ -1,0 +1,11 @@
+PART C INTERPRETATION
+============================================================
+
+1. Liquidity-Adjusted Hedging
+Britannia: lambda = 0.81, so the hedge is scaled down from -4.09 shares to -3 shares, leaving residual delta of 1.09. Lower liquidity reduces hedge effectiveness because the portfolio cannot be fully neutralized without trading more stock.
+Larsen & Toubro: lambda = 1.00, so the position is close to fully hedgeable. The hedge is adjusted from -1.18 shares to -1 shares, leaving residual delta of 0.18.
+
+2. Hedging Effectiveness
+Larsen & Toubro: delta hedging reduces average absolute price-shock PnL by 53.66%.
+Britannia: delta hedging reduces average absolute price-shock PnL by 75.01%.
+Across the volatility-shock scenarios, hedged and unhedged PnL are identical because the hedge uses only the underlying stock. A stock hedge offsets delta risk from spot moves, but it does not neutralize vega risk from volatility changes.
